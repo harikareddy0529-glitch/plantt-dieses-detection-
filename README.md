@@ -106,3 +106,11 @@ AgroVision is an advanced, production-ready web application designed for farmers
 * **Client-Side Image Processing**: Leaf images are compressed in-memory via HTML5 Canvas before sending.
 * **No Image Storage Tracking**: Photos are processed statelessly for disease inference and are never logged to public databases.
 * **API Key Protection**: Supports user-provided runtime keys stored securely in local browser memory.
+
+
+
+
+
+
+https://github.com/user-attachments/assets/441954cb-0d77-4ef5-b5fd-336cff6ddf22
+
